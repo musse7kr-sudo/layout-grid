@@ -1,0 +1,38 @@
+body {
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: #eee;
+  font-family: sans-serif;
+}
+
+.main {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+  width: 90%;
+  max-width: 800px;
+}
+
+.box {
+  background: lightgreen;
+  padding: 40px;
+  text-align: center;
+  font-weight: bold;
+  border-radius: 8px;
+}
+
+/* Responsivt för mindre skärmar */
+@media (max-width: 800px) {
+  .main {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 500px) {
+  .main {
+    grid-template-columns: 1fr;
+  }
+}
